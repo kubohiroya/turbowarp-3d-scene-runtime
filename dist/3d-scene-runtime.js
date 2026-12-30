@@ -3,6 +3,9 @@
 // Description: Applies a 3D/AR scene description by dispatching its call plan to turbowarp-aframe and turbowarp-ar.
 // By: Hiroya Kubo
 // License: MPL-2.0
+// Version: 0.9.3
+// Package: @kubohiroya/turbowarp-3d-scene-runtime
+// Repository: https://github.com/kubohiroya/turbowarp-3d-scene-runtime
 
 (function (Scratch) {
   'use strict';
