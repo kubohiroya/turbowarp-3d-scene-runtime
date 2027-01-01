@@ -204,6 +204,9 @@ importers:
       '@kubohiroya/turbowarp-extension-manifest':
         specifier: ^0.11.0
         version: 0.11.0
+      '@kubohiroya/turbowarp-extension-tools':
+        specifier: ^0.1.2
+        version: 0.1.2
       '@kubohiroya/vite-plugin-turbowarp-extension':
         specifier: ^1.1.0
         version: 1.1.0(vite@8.3.0(@types/node@24.13.6)(jiti@2.7.0)(yaml@2.9.1))
@@ -321,6 +324,11 @@ packages:
   '@kubohiroya/turbowarp-extension-manifest@0.11.0':
     resolution: {integrity: sha512-xGhuZG537xNeyxaNGO9RIY/O7bqkVLHSZR2Dmy79mE7Iq15HurZ4XGiHVzAKAIJIGodcpB62Q4LZEy3aFt9RFg==}
     engines: {node: ^22.18.0 || >=24}
+
+  '@kubohiroya/turbowarp-extension-tools@0.1.2':
+    resolution: {integrity: sha512-3Ad8kYftq55AFpxtN9scSNSmRRgUcWkFaf6Jn+H1hm1+xay9zlocCtOSvF81/5ZMh+vGImPDJ+ajbKlznSqlRw==}
+    engines: {node: ^22.18.0 || >=24}
+    hasBin: true
 
   '@kubohiroya/turbowarp-scene-graph@0.8.1':
     resolution: {integrity: sha512-SDl3AcR2e2Y/dmwTyViwgf/9OQXbQ6TnCmxWkoKWW466kYTfOGNY64mDyAflll7kQvXBP4UFw+HXbfA3F697KA==}
@@ -1322,6 +1330,8 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
 
   '@kubohiroya/turbowarp-extension-manifest@0.11.0': {}
+
+  '@kubohiroya/turbowarp-extension-tools@0.1.2': {}
 
   '@kubohiroya/turbowarp-scene-graph@0.8.1':
     dependencies:
